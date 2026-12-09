@@ -1,0 +1,18 @@
+# Hi, I'm Ana
+
+I'm a forward deployed strategist. I work with organizations on the AI tools they already pay for: what's switched on, what nobody uses, and where the value is sitting unclaimed.
+
+Most of the time the gap isn't the tool. Nobody mapped its features to the work people actually do. So I evaluate what's there, run value realization on the features teams skip, and help decide which use cases are worth it and what to build on top.
+
+This is where I publish what I build with AI. Mostly skills and small tools I use in my own work, shared so you can use them or pull them apart.
+
+## What's here
+
+| Repo | What it does |
+|---|---|
+| [pitch-desk](https://github.com/AnaEkman/pitch-desk) | A skill that finds angles, checks outlet rules, fact-checks and tracks article pitches. You write the pitch and you press send. |
+| watch-video (coming soon) | Lets an AI assistant "watch" a TikTok, Instagram, YouTube or X video from a link, for free, on your own machine. |
+
+## How I build
+
+I build in Claude first, use it for real, then publish. Each repo has a changelog that says what changed and why, including what broke.
