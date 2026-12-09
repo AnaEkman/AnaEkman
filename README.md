@@ -12,6 +12,7 @@ This is where I publish what I build with AI. Mostly skills and small tools I us
 |---|---|
 | [pr-pitch-desk](https://github.com/AnaEkman/pr-pitch-desk) | A PR skill for pitching articles, op-eds and expert quotes to publications. It finds angles, checks outlet rules, fact-checks and tracks pitches. You write the pitch and you press send. |
 | [linkedin-like-ana](https://github.com/AnaEkman/linkedin-like-ana) | Writes LinkedIn posts and articles that sound like a real person, structured so AI search tools can find and cite them. |
+| [channel-sales-skills](https://github.com/AnaEkman/channel-sales-skills) | Skills for people who sell through partners: follow-ups for each audience, deal registration in the CRM update, and an enablement kit for partner reps. |
 | [watch-video](https://github.com/AnaEkman/watch-video) | Lets an AI assistant "watch" a TikTok, Instagram, YouTube or X video from a link, for free, on your own machine. |
 
 ## How I build
