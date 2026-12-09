@@ -10,7 +10,7 @@ This is where I publish what I build with AI. Mostly skills and small tools I us
 
 | Repo | What it does |
 |---|---|
-| [pitch-desk](https://github.com/AnaEkman/pitch-desk) | A skill that finds angles, checks outlet rules, fact-checks and tracks article pitches. You write the pitch and you press send. |
+| [pr-pitch-desk](https://github.com/AnaEkman/pr-pitch-desk) | A PR skill for pitching articles, op-eds and expert quotes to publications. It finds angles, checks outlet rules, fact-checks and tracks pitches. You write the pitch and you press send. |
 | [watch-video](https://github.com/AnaEkman/watch-video) | Lets an AI assistant "watch" a TikTok, Instagram, YouTube or X video from a link, for free, on your own machine. |
 
 ## How I build
