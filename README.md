@@ -6,6 +6,8 @@ Most of the time the gap isn't the tool. Nobody mapped its features to the work 
 
 This is where I publish what I build with AI. Mostly skills and small tools I use in my own work, shared so you can use them or pull them apart.
 
+Website: [ekmangtm.com](https://ekmangtm.com)
+
 ## What's here
 
 | Repo | What it does |
