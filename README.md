@@ -1,6 +1,6 @@
 # Hi, I'm Ana
 
-I'm a forward deployed strategist. I work with organizations on the AI tools they already pay for: what's switched on, what nobody uses, and where the value is sitting unclaimed.
+I'm an AI go-to-market advisor and the founder of EkmanGTM. I help sales and partner teams prove AI is moving their numbers. I work with organizations on the AI tools they already pay for: what's switched on, what nobody uses, and where the value is sitting unclaimed.
 
 Most of the time the gap isn't the tool. Nobody mapped its features to the work people actually do. So I evaluate what's there, run value realization on the features teams skip, and help decide which use cases are worth it and what to build on top.
 
